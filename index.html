@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shaila Kassali | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">SK</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, my name is</p>
+      <h1 class="hero-name">Shaila Kassali</h1>
+      <h2 class="hero-tagline">Building the future of the internet.</h2>
+      <p class="hero-description">
+        I'm a software engineer at <span class="highlight">Cloudflare</span>, focused on 
+        building performant, secure, and scalable systems that help make the internet 
+        better for everyone.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-graphic">
+        <div class="orbit orbit-1"></div>
+        <div class="orbit orbit-2"></div>
+        <div class="orbit orbit-3"></div>
+        <div class="core"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a passionate software engineer who thrives on solving complex problems at scale. 
+            Currently at <strong>Cloudflare</strong>, I work on infrastructure and services 
+            that power millions of websites and APIs across the globe.
+          </p>
+          <p>
+            I believe in writing clean, maintainable code and building systems that are both 
+            resilient and developer-friendly. My work spans distributed systems, network 
+            performance, and developer tooling.
+          </p>
+          <p>
+            When I'm not coding, you'll find me exploring new technologies, contributing to 
+            open source, and staying curious about the ever-evolving landscape of web infrastructure.
+          </p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">Cloudflare</span>
+            <span class="stat-label">Current Company</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">Distributed</span>
+            <span class="stat-label">Systems Focus</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">Global</span>
+            <span class="stat-label">Scale Impact</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Software Engineer</h3>
+              <span class="timeline-company">Cloudflare</span>
+            </div>
+            <span class="timeline-date">Present</span>
+            <ul class="timeline-details">
+              <li>Build and maintain high-performance distributed systems serving millions of requests</li>
+              <li>Develop tooling and services that improve developer experience and platform reliability</li>
+              <li>Collaborate cross-functionally to design and ship features that enhance internet security and performance</li>
+              <li>Contribute to systems that protect and accelerate web traffic at a global scale</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills & Technologies</h2>
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Go</span>
+            <span class="skill-tag">Rust</span>
+            <span class="skill-tag">TypeScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Infrastructure & Cloud</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Cloudflare Workers</span>
+            <span class="skill-tag">AWS</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Kubernetes</span>
+            <span class="skill-tag">Terraform</span>
+            <span class="skill-tag">CI/CD</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Systems & Networking</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Distributed Systems</span>
+            <span class="skill-tag">DNS</span>
+            <span class="skill-tag">HTTP/3</span>
+            <span class="skill-tag">TCP/IP</span>
+            <span class="skill-tag">Load Balancing</span>
+            <span class="skill-tag">Edge Computing</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3>Tools & Practices</h3>
+          <div class="skill-tags">
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">Redis</span>
+            <span class="skill-tag">GraphQL</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+          </div>
+          <h3>Edge Performance Monitor</h3>
+          <p>Real-time monitoring dashboard for edge network performance metrics, built with Workers and Durable Objects for low-latency data aggregation.</p>
+          <div class="project-tags">
+            <span>Cloudflare Workers</span>
+            <span>TypeScript</span>
+            <span>D1</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <line x1="3" y1="9" x2="21" y2="9"/>
+              <line x1="9" y1="21" x2="9" y2="9"/>
+            </svg>
+          </div>
+          <h3>Distributed Config Service</h3>
+          <p>A globally distributed configuration management service with strong consistency guarantees and sub-millisecond read latency at the edge.</p>
+          <div class="project-tags">
+            <span>Go</span>
+            <span>Raft Consensus</span>
+            <span>gRPC</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3>Security Rules Engine</h3>
+          <p>High-throughput rule evaluation engine for filtering malicious traffic, processing millions of requests per second with minimal latency overhead.</p>
+          <div class="project-tags">
+            <span>Rust</span>
+            <span>WebAssembly</span>
+            <span>Lua</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </div>
+          <h3>Developer CLI Toolkit</h3>
+          <p>Command-line toolkit for streamlining local development workflows, including automated testing, deployment previews, and environment management.</p>
+          <div class="project-tags">
+            <span>Go</span>
+            <span>Cobra</span>
+            <span>Docker</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-content">
+        <p class="contact-text">
+          I'm always open to discussing new opportunities, interesting projects, or just 
+          having a chat about technology. Feel free to reach out!
+        </p>
+        <div class="contact-links">
+          <a href="mailto:shaila@example.com" class="contact-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+            <span>shaila@example.com</span>
+          </a>
+          <a href="https://github.com/shailakassali" class="contact-link" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+            </svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://linkedin.com/in/shailakassali" class="contact-link" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+              <rect x="2" y="9" width="4" height="12"/>
+              <circle cx="4" cy="4" r="2"/>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>Designed & Built by Shaila Kassali</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
